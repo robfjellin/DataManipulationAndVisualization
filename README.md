@@ -1,6 +1,9 @@
 # Data manipulation and visualization
 ![Screenshot of /docs](./docs/site.png)
 
+# Purpose
+The purpose of this project is to read a `.csv` file and ingest/manipulate the data using Pandas, then plotting said data and returning it as a JSON with FastAPI
+
 ## Installation & Setup
 This project utilizes uv for the environment management
 
@@ -43,4 +46,5 @@ With the first two filtering the data and the latter displaying the plot
 Run this command
 ```bash
 uv run pytest
+
 ```
